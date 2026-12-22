@@ -42,7 +42,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.5",
-    "aedes": "^1.2.0",
+    "aedes": "^2.1.0",
     "homebridge": "2.5.1",
     "typescript": "^7.0.2"
   },
